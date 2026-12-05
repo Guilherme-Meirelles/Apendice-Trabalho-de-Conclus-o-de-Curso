@@ -7,12 +7,12 @@ names = {'fosmc'};
 controller = {'FOSMC Controller'};
 
 
-data.lbd1_min = {'1.5'};
-data.lbd2_min = {'4'};
-data.lbd3_min = {'1.5'};
-data.lbd1_max = {'1.5'};
-data.lbd2_max = {'4'};
-data.lbd3_max = {'1.5'};
+data.lbd1_min = {'0.3'};
+data.lbd2_min = {'1.0'};
+data.lbd3_min = {'0.3'};
+data.lbd1_max = {'0.3'};
+data.lbd2_max = {'1.0'};
+data.lbd3_max = {'0.3'};
 data.r = {'1'};
 data.d1 = {'[-0.3 -0.2 -0.1 0 0.1 0.2 0.3]'};
 data.d2 = {'[-0.5 -0.33 -0.16 0 0.16 0.33 0.5]'};
@@ -20,10 +20,10 @@ data.delta1 = {'0.15'};
 data.delta2 = {'0.15'};
 data.k1 = {'0.1'};
 data.k2 = {'0.1'};
-data.gamma1 = {'0.1'};
-data.gamma2 = {'0.1'};
-data.a1 = {'0.1'};
-data.a2 = {'0.1'};
+data.gamma1 = {'1.0'};
+data.gamma2 = {'1.0'};
+data.a1 = {'0.2'};
+data.a2 = {'0.2'};
 
 open_system('fosmc_mobilesim_fuzzy');
 
